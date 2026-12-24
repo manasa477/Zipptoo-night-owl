@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Raw large files (keep processed compact files only if deploying to Streamlit Cloud)
+data/raw/*
+!data/raw/.gitkeep
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
